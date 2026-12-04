@@ -1,0 +1,12 @@
+# Archivos generados por Python y pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos generados en cada ejecucion (reportes, capturas y logs)
+logs/
+reports/
+
+# Entornos virtuales
+venv/
+.venv/
